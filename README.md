@@ -3,8 +3,9 @@
 <div align="center">
 
 <a href="https://roadmap.sh/u/yurei07"><img src="https://img.shields.io/badge/roadmap.sh-progress-D71921?style=flat-square&labelColor=000000" alt="roadmap.sh"></a>
-<img src="https://img.shields.io/badge/status-open%20to%20internship-ffffff?style=flat-square&labelColor=000000" alt="Status">
 <img src="https://img.shields.io/github/followers/yurei07?label=followers&style=flat-square&color=8A8A8A&labelColor=000000" alt="Followers">
+<img src="https://img.shields.io/badge/status-open%20to%20internship-ffffff?style=flat-square&labelColor=000000" alt="Status">
+<a href="https://www.linkedin.com/in/nazariii-palahnii-a66171452/"><img src="https://img.shields.io/badge/LinkedIn&style=flat-square&color=8A8A8A&labelColor=000000" alt="LinkedIn"></a>
 
 </div>
 
